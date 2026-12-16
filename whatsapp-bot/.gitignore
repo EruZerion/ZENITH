@@ -1,0 +1,55 @@
+# ==========================================
+#  GMAROKEZ Bot - .gitignore
+#  WAJIB: jangan pernah commit data sensitif
+# ==========================================
+
+# --- Dependency ---
+node_modules/
+
+# --- Environment / API key ---
+.env
+.env.*
+!.env.example
+
+# --- Session WhatsApp (SANGAT PENTING) ---
+auth/
+auth_info/
+session/
+sessions/
+baileys_store.json
+*.baileys_state.json
+creds.json
+app_state_sync_key.json
+app_state_sync_*.json
+*.db
+
+# --- Database bot ---
+database/
+*.sqlite
+*.sqlite3
+
+# --- Log & debug ---
+*.log
+logs/
+npm-debug.log*
+debug/
+tmp/
+temp/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Backup / upload ---
+backup/
+uploads/
+*.zip
+*.tar.gz
+
+# --- Local dev folder (dipindah manual ke _local_only/) ---
+_local_only/
+.deployignore
+

@@ -1,0 +1,40 @@
+# ============================================================
+#  RENDER.COM BLUEPRINT — GMARBINI Bridge (Flask REST API)
+#  Deploy: https://render.com/deploy?repo=<url-github-anda>
+#
+#  CARA PAKAI:
+#   1. Push repo ini ke GitHub (JANGAN ikut commit .env).
+#   2. Di Render: New > Blueprint > pilih repo > Apply.
+#   3. Render akan meminta Environment Variables (lihat di bawah).
+#   4. Setelah aktif, salin URL https://xxx.onrender.com
+#      ke DISCORD_BRIDGE_URL pada .env bot WhatsApp.
+# ============================================================
+
+services:
+  - type: web
+    name: gmarbini-bridge
+    runtime: python
+    plan: free            # free tier: 512 MB RAM, tidur setelah 15 menit idle
+    region: singapore     # paling dekat dengan Indonesia
+    branch: main
+
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bridge_server.py
+
+    healthCheckPath: /health
+
+    envVars:
+      # --- WAJIB DIISI MANUAL DI DASHBOARD RENDER ---
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: BRIDGE_SECRET_KEY
+        generateValue: true   # Render generate 64-char random otomatis
+      - key: BRIDGE_TUNNEL
+        value: none           # cloud = tidak perlu tunnel, URL dari Render
+      - key: BRIDGE_SYNC_WA_ENV
+        value: "false"        # .env WA ada di PC, tidak di server
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+
+    # Auto-deploy setiap push ke main
+    autoDeploy: true

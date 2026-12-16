@@ -1,0 +1,8 @@
+# ==========================================
+# GMAROKEZ Bot - Procfile
+# ============================================================
+# Pterodactyl / Botcheck / Discloud
+# Install: copy content below, save as 'Procfile'
+# Startup Command: bash start.sh  (or 'npm run start' pas config start.sh)
+
+# Production start

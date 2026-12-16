@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-10-02T03:41:05.233Z",
+  "count": 8,
+  "sounds": [
+    {
+      "key": "dangdut",
+      "label": "Dangdut",
+      "emoji": "🎵",
+      "file": "dangdut.wav",
+      "bytes": 56492,
+      "durationSec": 1.4,
+      "builtin": true
+    },
+    {
+      "key": "gong",
+      "label": "Gong",
+      "emoji": "🔞",
+      "file": "gong.wav",
+      "bytes": 97064,
+      "durationSec": 2.2,
+      "builtin": true
+    },
+    {
+      "key": "nope",
+      "label": "Nope",
+      "emoji": "🚫",
+      "file": "nope.wav",
+      "bytes": 26504,
+      "durationSec": 0.6,
+      "builtin": true
+    },
+    {
+      "key": "win",
+      "label": "Win",
+      "emoji": "🎉",
+      "file": "win.wav",
+      "bytes": 38852,
+      "durationSec": 1,
+      "builtin": true
+    },
+    {
+      "key": "lose",
+      "label": "Lose",
+      "emoji": "😔",
+      "file": "lose.wav",
+      "bytes": 38852,
+      "durationSec": 1,
+      "builtin": true
+    },
+    {
+      "key": "alarm",
+      "label": "Alarm",
+      "emoji": "⏰",
+      "file": "alarm.wav",
+      "bytes": 88244,
+      "durationSec": 2,
+      "builtin": true
+    },
+    {
+      "key": "laugh",
+      "label": "Laugh",
+      "emoji": "😂",
+      "file": "laugh.wav",
+      "bytes": 52964,
+      "durationSec": 1.2,
+      "builtin": true
+    },
+    {
+      "key": "knock",
+      "label": "Knock",
+      "emoji": "🕓",
+      "file": "knock.wav",
+      "bytes": 44144,
+      "durationSec": 1,
+      "builtin": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+name: Discord Bot CI (Python)
+
+on:
+  push:
+    branches: [main]
+    paths: ['discord-bot/**', '.github/workflows/ci-python.yml']
+  pull_request:
+    paths: ['discord-bot/**', '.github/workflows/ci-python.yml']
+
+concurrency:
+  group: ci-python-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compile:
+    name: Compile & import check (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: discord-bot/requirements.txt
+
+      - name: Install dependencies
+        working-directory: discord-bot
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Byte-compile all modules
+        working-directory: discord-bot
+        run: python -m compileall -q . -x "(\.venv|__pycache__)"
