@@ -5,292 +5,285 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ZENITH · Dua Bot, Satu Ekosistem</title>
   <meta name="description" content="ZENITH - ekosistem bot Discord (Zenith) dan WhatsApp (GMAROKEZ): 20 minigame, AI chat, hunt, achievement, dan REST bridge." />
-  <meta name="theme-color" content="#04110d" />
+  <meta name="theme-color" content="#f6f1e7" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
-  <div class="grid-overlay" aria-hidden="true"></div>
-  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="ticker-bar" aria-hidden="true">
+    <div class="ticker-track">
+      <span>★ 20 MINIGAME</span><span>★ DISCORD + WHATSAPP</span><span>★ AI MULTI-PROVIDER</span>
+      <span>★ REST BRIDGE</span><span>★ SQLITE + JSON</span><span>★ OPEN SOURCE</span>
+      <span>★ 20 MINIGAME</span><span>★ DISCORD + WHATSAPP</span><span>★ AI MULTI-PROVIDER</span>
+      <span>★ REST BRIDGE</span><span>★ SQLITE + JSON</span><span>★ OPEN SOURCE</span>
+    </div>
+  </div>
 
-  <header class="topbar">
-    <a class="logo" href="#home"><span class="logo-mark">Z</span> ZENITH</a>
-    <nav class="topnav" aria-label="Navigasi">
-      <a href="#bots">Bot</a>
-      <a href="#demo">Demo</a>
-      <a href="#fitur">Fitur</a>
-      <a href="#teknologi">Teknologi</a>
+  <header class="site-head">
+    <a class="wordmark" href="#home">
+      <span class="mark">Z</span>
+      <span class="word">ZENITH<em>.</em></span>
+    </a>
+    <nav class="menu">
+      <a href="#bots">BOT</a>
+      <a href="#demo">DEMO</a>
+      <a href="#fitur">FITUR</a>
+      <a href="#teknologi">STACK</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-small" href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA" target="_blank" rel="noopener">
-      <img src="https://cdn.simpleicons.org/github/white" alt="" width="14" height="14" /> GitHub
+    <a class="stamp-btn" href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA" target="_blank" rel="noopener">
+      <img src="https://cdn.simpleicons.org/github/111111" alt="" width="16" height="16" /> GITHUB ↗
     </a>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero" id="home">
-      <div class="meteors" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="hero-content">
-        <p class="pill"><span class="live-dot"></span> dua bot · satu ekosistem</p>
-        <h1 class="hero-title">
-          <span class="line">Bangun komunitas</span>
-          <span class="line">dengan <span class="grad">ZENITH</span></span>
+      <div class="hero-left">
+        <p class="sticker sticker-yellow">OPEN SOURCE · v1.0</p>
+        <h1>
+          Dua bot.<br />
+          Satu <span class="marker">ekosistem</span>.<br />
+          Tanpa drama.
         </h1>
-        <p class="hero-desc">
-          Ekosistem bot <strong>Discord</strong> dan <strong>WhatsApp</strong> untuk komunitas gaming:
-          20 minigame, AI chat, sistem hunt, achievement, dan jembatan REST yang menghubungkan keduanya.
+        <p class="hero-text">
+          <strong>ZENITH</strong> adalah kumpulan bot <strong>Discord</strong> dan
+          <strong>WhatsApp</strong> untuk komunitas gaming: 20 minigame, AI chat,
+          sistem hunt, achievement, dan jembatan REST yang menghubungkan keduanya.
+          Semua data tersimpan di komputermu sendiri.
         </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#demo">Coba Demo <span>→</span></a>
-          <a class="btn btn-ghost" href="#fitur">Lihat Fitur</a>
+        <div class="hero-buttons">
+          <a class="btn btn-green" href="#demo">COBA DEMO →</a>
+          <a class="btn btn-white" href="#fitur">LIHAT FITUR</a>
         </div>
-        <div class="hero-meta">
-          <div><strong class="ticker" data-to="2">0</strong><span>Bot</span></div>
-          <div><strong class="ticker" data-to="20">0</strong><span>Minigame</span></div>
-          <div><strong class="ticker" data-to="4">0</strong><span>Provider AI</span></div>
-          <div><strong class="ticker" data-to="100" data-suffix="%">0</strong><span>Lokal</span></div>
+
+        <div class="stats-stickers">
+          <div class="stat-stick s-lime"><strong class="ticker" data-to="2">0</strong><span>BOT</span></div>
+          <div class="stat-stick s-pink"><strong class="ticker" data-to="20">0</strong><span>MINIGAME</span></div>
+          <div class="stat-stick s-blue"><strong class="ticker" data-to="4">0</strong><span>PROVIDER AI</span></div>
+          <div class="stat-stick s-yellow"><strong class="ticker" data-to="100" data-suffix="%">0</strong><span>LOKAL</span></div>
         </div>
       </div>
 
-      <div class="hero-visual" aria-hidden="true">
-        <div class="phone">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <div class="chat-head"><span class="avatar wa">G</span><div><strong>GMAROKEZ</strong><small>online</small></div></div>
-            <div class="chat-body" id="heroChat"></div>
-            <div class="chat-input"><span>Ketik perintah…</span><span class="send">➤</span></div>
+      <div class="hero-right">
+        <div class="window">
+          <div class="window-bar">
+            <span class="wb-dot"></span><span class="wb-dot"></span><span class="wb-dot"></span>
+            <strong>gmarbot — chat</strong>
           </div>
+          <div class="window-body" id="heroChat"></div>
+          <div class="window-input"><span>&gt; ketik perintah…</span><span class="blink">▌</span></div>
         </div>
-        <div class="floating-badge fb-1">🐉 hunt</div>
-        <div class="floating-badge fb-2">🎲 minigame</div>
-        <div class="floating-badge fb-3">🤖 AI chat</div>
+        <p class="hand-note">↑ ini bot WhatsApp-nya, hidup di HP-mu~</p>
       </div>
     </section>
 
-    <!-- MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>!hunt</span><span>!dadu</span><span>!slot</span><span>!ai</span><span>!king</span><span>!godeater</span>
-        <span>!profil</span><span>!leaderboard</span><span>!dc-hunt</span><span>!suit</span><span>!tebak</span><span>!kuis</span>
-        <span>!hunt</span><span>!dadu</span><span>!slot</span><span>!ai</span><span>!king</span><span>!godeater</span>
-        <span>!profil</span><span>!leaderboard</span><span>!dc-hunt</span><span>!suit</span><span>!tebak</span><span>!kuis</span>
-      </div>
-    </div>
-
-    <!-- BOTS TABS -->
-    <section class="section" id="bots">
-      <p class="kicker">01 <span>//</span> Dua Bot</p>
-      <h2 class="section-title">Satu ekosistem, <span class="grad">dua platform</span>.</h2>
-
-      <div class="tabs" role="tablist">
-        <button class="tab active" role="tab" data-tab="discord">Discord · Zenith</button>
-        <button class="tab" role="tab" data-tab="whatsapp">WhatsApp · GMAROKEZ</button>
+    <section class="band" id="bots">
+      <div class="band-head">
+        <span class="band-num">01</span>
+        <h2>DUA BOT, DUA RASA</h2>
+        <span class="band-tag">pilih mau lihat yang mana</span>
       </div>
 
-      <div class="tab-panels">
-        <article class="tab-panel active" id="panel-discord">
-          <div class="panel-copy">
-            <h3>Zenith <span class="badge-sm">Python · discord.py</span></h3>
-            <p>Bot Discord untuk komunitas gaming dengan sistem mendalam:</p>
-            <ul class="check-list">
-              <li>Hunt bergaya <strong>Monster Hunter</strong>: monster, ukuran hunt, party, equipment, deviant.</li>
-              <li><strong>Achievement</strong> persisten lintas sistem game.</li>
-              <li>Garage otomotif &amp; PC builder, ensiklopedia, lifestyle, warung, sysadmin.</li>
-              <li>Penyimpanan <strong>SQLite</strong> + REST bridge &amp; web server keep-alive.</li>
+      <div class="switch">
+        <button class="tab active" data-tab="discord">🎮 DISCORD · ZENITH</button>
+        <button class="tab" data-tab="whatsapp">📱 WHATSAPP · GMAROKEZ</button>
+      </div>
+
+      <div class="panels">
+        <article class="panel-card active" id="panel-discord">
+          <div class="panel-info">
+            <h3>Zenith <span class="mini-tag">Python · discord.py</span></h3>
+            <ul class="dash-list">
+              <li>Hunt bergaya Monster Hunter: monster, party, equipment, deviant</li>
+              <li>Achievement persisten lintas sistem game</li>
+              <li>Garage otomotif, PC builder, ensiklopedia, warung, sysadmin</li>
+              <li>SQLite + REST bridge + web server keep-alive</li>
             </ul>
           </div>
-          <div class="panel-visual">
-            <div class="dc-card">
-              <div class="dc-head"><span class="avatar dc">Z</span><strong>Zenith</strong><span class="bot-tag">BOT</span></div>
-              <div class="dc-embed">
-                <p class="embed-title">🐉 Hunt Result</p>
-                <p><strong>Kushala Daora</strong> · 9:51 · 0 kali mati</p>
-                <div class="embed-bar"><span style="width:82%"></span></div>
-                <p class="embed-foot">Material: Daora Gem ×1 · Hunter Rank +120</p>
-              </div>
+          <div class="panel-demo dc-demo">
+            <div class="demo-head"><span class="circle dc">Z</span><strong>Zenith</strong><span class="bot-chip">BOT</span></div>
+            <div class="demo-embed">
+              <b>🐉 Hunt Result</b>
+              <p>Kushala Daora · 9:51 · 0 kali mati</p>
+              <div class="meter"><span style="width:82%"></span></div>
+              <small>Daora Gem ×1 · Hunter Rank +120</small>
             </div>
           </div>
         </article>
 
-        <article class="tab-panel" id="panel-whatsapp">
-          <div class="panel-copy">
-            <h3>GMAROKEZ <span class="badge-sm">Node.js · Baileys</span></h3>
-            <p>Bot WhatsApp untuk grup sehari-hari:</p>
-            <ul class="check-list">
-              <li><strong>20 minigame</strong>: suit, dadu, koin, slot, tebak angka, hangman, family feud, dan lainnya.</li>
-              <li><strong>AI chat</strong> multi-provider (Groq → Gemini → OpenRouter → NIM).</li>
-              <li><strong>King of the Group</strong>: poin, decay anti-AFK, anti-cheat.</li>
-              <li>Webhook Saweria, utility media/musik, RBAC admin/owner, bridge <code>.dc-*</code>.</li>
+        <article class="panel-card" id="panel-whatsapp">
+          <div class="panel-info">
+            <h3>GMAROKEZ <span class="mini-tag">Node.js · Baileys</span></h3>
+            <ul class="dash-list">
+              <li>20 minigame: dadu, slot, suit, hangman, family feud, dll.</li>
+              <li>AI chat multi-provider (Groq → Gemini → OpenRouter → NIM)</li>
+              <li>King of the Group: poin, decay anti-AFK, anti-cheat</li>
+              <li>Webhook Saweria, utility media, RBAC, bridge <code>.dc-*</code></li>
             </ul>
           </div>
-          <div class="panel-visual">
-            <div class="wa-card">
-              <div class="wa-head"><span class="avatar wa">G</span><strong>GMAROKEZ</strong></div>
-              <div class="wa-messages">
-                <div class="wa-msg user">.dadu besar</div>
-                <div class="wa-msg bot">🎲 Dadu: <strong>4 + 6 = 10</strong> · BESAR!<br /><span class="win">+120 koin</span></div>
-                <div class="wa-msg user">.king</div>
-                <div class="wa-msg bot">👑 Raja grup: <strong>Arfan</strong> · 1.240 poin</div>
-              </div>
-            </div>
+          <div class="panel-demo wa-demo">
+            <div class="demo-head"><span class="circle wa">G</span><strong>GMAROKEZ</strong></div>
+            <div class="wa-bubble user">.dadu besar</div>
+            <div class="wa-bubble bot">🎲 <b>4 + 6 = 10</b> · BESAR! <br /><span class="coin">+120 koin</span></div>
+            <div class="wa-bubble user">.king</div>
+            <div class="wa-bubble bot">👑 Raja: <b>Arfan</b> · 1.240 poin</div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- DEMO MINIGAME -->
-    <section class="section" id="demo">
-      <p class="kicker">02 <span>//</span> Demo</p>
-      <h2 class="section-title">Coba sendiri: <span class="grad">lempar dadu</span>.</h2>
-      <p class="section-desc">Salah satu dari 20 minigame di bot WhatsApp. Pilih tebakanmu, lalu lempar.</p>
+    <section class="band band-dark" id="demo">
+      <div class="band-head">
+        <span class="band-num">02</span>
+        <h2>COBA MINIGAME-NYA</h2>
+        <span class="band-tag">lempar dadu · 1 dari 20 minigame</span>
+      </div>
 
-      <div class="dice-game">
-        <div class="dice-stage">
-          <div class="die" id="die1">🎲</div>
-          <div class="die" id="die2">🎲</div>
+      <div class="arcade">
+        <div class="arcade-screen">
+          <div class="dice-row">
+            <div class="cube" id="die1">⚀</div>
+            <div class="cube" id="die2">⚀</div>
+          </div>
+          <p class="arcade-result" id="diceResult">PILIH TEBAKAN DULU…</p>
+          <p class="arcade-score">SKOR <strong id="diceScore">0</strong> · PERCOBAAN <strong id="diceTries">0</strong></p>
         </div>
-        <div class="dice-controls">
+        <div class="arcade-panel">
+          <p class="arcade-label">TEBAKAN:</p>
           <div class="bet-buttons" id="betButtons">
-            <button data-bet="kecil">Kecil (2-6)</button>
-            <button data-bet="besar">Besar (7-12)</button>
-            <button data-bet="genap">Genap</button>
-            <button data-bet="ganjil">Ganjil</button>
+            <button data-bet="kecil">KECIL<br /><small>2–6</small></button>
+            <button data-bet="besar">BESAR<br /><small>7–12</small></button>
+            <button data-bet="genap">GENAP</button>
+            <button data-bet="ganjil">GANJIL</button>
           </div>
-          <button class="btn btn-primary" id="rollBtn" disabled>Lempar Dadu</button>
-          <p class="dice-result" id="diceResult">Pilih tebakan dulu…</p>
-          <p class="dice-score">Skor kamu: <strong id="diceScore">0</strong> · percobaan: <strong id="diceTries">0</strong></p>
+          <button class="btn btn-yellow btn-wide" id="rollBtn" disabled>LEMPAR DADU 🎲</button>
+          <p class="arcade-hint">Menang +10 · kalah −5 (tidak bisa minus)</p>
         </div>
       </div>
     </section>
 
-    <!-- FITUR / BENTO -->
-    <section class="section" id="fitur">
-      <p class="kicker">03 <span>//</span> Fitur</p>
-      <h2 class="section-title">Yang bisa dilakukan <span class="grad">keduanya</span>.</h2>
+    <section class="band" id="fitur">
+      <div class="band-head">
+        <span class="band-num">03</span>
+        <h2>APA YANG BISA DILAKUKAN</h2>
+        <span class="band-tag">enam hal favorit</span>
+      </div>
 
-      <div class="bento">
-        <article class="bento-item span-2 glow-border">
-          <span class="bento-emoji">🎮</span>
-          <h3>20 Minigame</h3>
-          <p>Kompetitif dan santai: duel suit, dadu dengan taruhan, slot 5 payline, tebak angka, family feud grup, dan banyak lagi.</p>
-          <div class="mini-tags"><span>dadu</span><span>slot</span><span>hangman</span><span>kuis</span><span>family feud</span></div>
+      <div class="feature-rows">
+        <article class="feature-row">
+          <span class="f-num">01</span>
+          <div><h3>🎮 20 Minigame</h3><p>Suit duel, dadu bertaruh, slot 5 payline, tebak angka, hangman, family feud grup, dan lainnya.</p></div>
+          <span class="f-tag">play</span>
         </article>
-        <article class="bento-item">
-          <span class="bento-emoji">🤖</span>
-          <h3>AI Chat</h3>
-          <p>Multi-provider dengan fallback otomatis; tetap membalas sopan walau tanpa API key.</p>
+        <article class="feature-row">
+          <span class="f-num">02</span>
+          <div><h3>🤖 AI Chat Multi-Provider</h3><p>Groq, Gemini, OpenRouter, NIM dengan fallback otomatis. Tanpa API key pun tetap membalas sopan.</p></div>
+          <span class="f-tag">ai</span>
         </article>
-        <article class="bento-item">
-          <span class="bento-emoji">👑</span>
-          <h3>King of the Group</h3>
-          <p>Poin, decay anti-AFK, dan anti-cheat menjaga papan peringkat tetap adil.</p>
+        <article class="feature-row">
+          <span class="f-num">03</span>
+          <div><h3>👑 King of the Group</h3><p>Papan raja grup dengan poin, decay anti-AFK, dan anti-cheat supaya persaingan tetap adil.</p></div>
+          <span class="f-tag">rank</span>
         </article>
-        <article class="bento-item">
-          <span class="bento-emoji">🔗</span>
-          <h3>REST Bridge</h3>
-          <p>Panggil perintah bot Discord dari WhatsApp dengan shared secret, retry dan status per platform.</p>
+        <article class="feature-row">
+          <span class="f-num">04</span>
+          <div><h3>🔗 REST Bridge</h3><p>Perintah bot Discord bisa dipanggil dari WhatsApp lewat shared secret, lengkap dengan status per platform.</p></div>
+          <span class="f-tag">link</span>
         </article>
-        <article class="bento-item glow-border">
-          <span class="bento-emoji">🐉</span>
-          <h3>Hunt System</h3>
-          <p>Monster, party, equipment, achievement - semuanya tersimpan di SQLite.</p>
+        <article class="feature-row">
+          <span class="f-num">05</span>
+          <div><h3>🐉 Hunt &amp; Achievement</h3><p>Monster, party, equipment, deviant - semuanya tersimpan rapi di SQLite.</p></div>
+          <span class="f-tag">game</span>
         </article>
-        <article class="bento-item">
-          <span class="bento-emoji">💾</span>
-          <h3>Data Lokal</h3>
-          <p>SQLite untuk Discord, JSON store untuk WhatsApp. Mudah dibackup dan dipindah.</p>
+        <article class="feature-row">
+          <span class="f-num">06</span>
+          <div><h3>💾 Data Milikmu Sendiri</h3><p>SQLite untuk Discord, JSON store untuk WhatsApp. Gampang dibackup dan dipindah.</p></div>
+          <span class="f-tag">local</span>
         </article>
       </div>
     </section>
 
-    <!-- TEKNOLOGI -->
-    <section class="section" id="teknologi">
-      <p class="kicker">04 <span>//</span> Teknologi</p>
-      <h2 class="section-title">Dibangun dengan <span class="grad">stack ringan</span>.</h2>
-      <div class="tech-grid">
-        <div class="tech"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" /><span>Python 3.11+</span></div>
-        <div class="tech"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /><span>discord.py</span></div>
-        <div class="tech"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" /><span>Node.js 18+</span></div>
-        <div class="tech"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /><span>Baileys</span></div>
-        <div class="tech"><img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" /><span>SQLite</span></div>
-        <div class="tech"><img src="https://cdn.simpleicons.org/json/white" alt="" /><span>JSON store</span></div>
-        <div class="tech"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="" /><span>Docker</span></div>
-        <div class="tech"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="" /><span>GitHub Actions</span></div>
+    <section class="band" id="teknologi">
+      <div class="band-head">
+        <span class="band-num">04</span>
+        <h2>STACK-NYA RINGAN</h2>
+        <span class="band-tag">tanpa database server</span>
+      </div>
+      <div class="sticker-cloud">
+        <span class="sticker s-white"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" /> PYTHON 3.11+</span>
+        <span class="sticker s-blue"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /> DISCORD.PY</span>
+        <span class="sticker s-lime"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" /> NODE.JS 18+</span>
+        <span class="sticker s-green"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /> BAILEYS</span>
+        <span class="sticker s-yellow"><img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" /> SQLITE</span>
+        <span class="sticker s-pink"><img src="https://cdn.simpleicons.org/json/111111" alt="" /> JSON STORE</span>
+        <span class="sticker s-white"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="" /> DOCKER</span>
+        <span class="sticker s-purple"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="" /> ACTIONS</span>
       </div>
     </section>
 
-    <!-- CARA KERJA -->
-    <section class="section" id="cara-kerja">
-      <p class="kicker">05 <span>//</span> Cara Kerja</p>
-      <h2 class="section-title">Bagaimana keduanya <span class="grad">terhubung</span>.</h2>
-
-      <div class="flow">
-        <div class="flow-node wa">
-          <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /><strong>WhatsApp</strong><small>Baileys</small>
-        </div>
-        <div class="flow-arrow"><span>.dc-hunt</span><i>→</i></div>
-        <div class="flow-node bridge">
-          <span class="flow-icon">🔗</span><strong>REST Bridge</strong><small>x-bridge-token</small>
-        </div>
-        <div class="flow-arrow"><i>→</i><span>FakeContext</span></div>
-        <div class="flow-node dc">
-          <img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /><strong>Discord</strong><small>discord.py</small>
-        </div>
+    <section class="band" id="cara-kerja">
+      <div class="band-head">
+        <span class="band-num">05</span>
+        <h2>GIMANA MEREKA NYAMBUNG</h2>
+        <span class="band-tag">WA → bridge → Discord</span>
       </div>
-      <p class="flow-note">
-        Perintah dari WhatsApp dikirim ke endpoint REST bot Discord bersama secret yang sama,
-        lalu dibungkus menjadi konteks palsu agar perintah Discord bisa dijalankan -
-        hasilnya dikembalikan ke pengirim WhatsApp.
+
+      <div class="flow-row">
+        <div class="flow-box box-wa"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" /><b>WHATSAPP</b><small>Baileys</small></div>
+        <div class="flow-connector"><span>.dc-hunt</span><b>──▶</b></div>
+        <div class="flow-box box-bridge"><b>🔗</b><b>REST BRIDGE</b><small>x-bridge-token</small></div>
+        <div class="flow-connector"><b>──▶</b><span>FakeContext</span></div>
+        <div class="flow-box box-dc"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="" /><b>DISCORD</b><small>discord.py</small></div>
+      </div>
+      <p class="flow-text">
+        Perintah dari WhatsApp dikirim ke endpoint REST bot Discord dengan secret yang sama,
+        lalu dibungkus jadi konteks palsu supaya perintah Discord bisa dijalankan.
+        Hasilnya dikembalikan lagi ke pengirim WhatsApp.
       </p>
     </section>
 
-    <!-- FAQ -->
-    <section class="section" id="faq">
-      <p class="kicker">06 <span>//</span> FAQ</p>
-      <h2 class="section-title">Pertanyaan yang sering <span class="grad">muncul</span>.</h2>
+    <section class="band" id="faq">
+      <div class="band-head">
+        <span class="band-num">06</span>
+        <h2>FAQ</h2>
+        <span class="band-tag">yang paling sering ditanya</span>
+      </div>
 
-      <div class="faq">
+      <div class="faq-list">
         <details open>
-          <summary>Apa itu ZENITH?</summary>
-          <p>Ekosistem dua bot: Zenith (Discord, Python) dan GMAROKEZ (WhatsApp, Node.js) yang bisa berjalan terpisah atau terhubung lewat REST bridge.</p>
+          <summary>Apa itu ZENITH?<span class="plus">−</span></summary>
+          <p>Ekosistem dua bot: <b>Zenith</b> (Discord, Python) dan <b>GMAROKEZ</b> (WhatsApp, Node.js) yang bisa jalan sendiri atau terhubung lewat REST bridge.</p>
         </details>
         <details>
-          <summary>Apakah butuh API key?</summary>
-          <p>Tidak wajib. Fitur AI memakai key milikmu (Groq/Gemini/OpenRouter/NIM); tanpa key bot tetap jalan dan membalas sopan.</p>
+          <summary>Butuh API key?<span class="plus">+</span></summary>
+          <p>Tidak wajib. Fitur AI memakai key milikmu; tanpa key bot tetap jalan dan membalas sopan.</p>
         </details>
         <details>
-          <summary>Datanya disimpan di mana?</summary>
-          <p>Lokal. Discord memakai SQLite, WhatsApp memakai JSON store. Sesi WhatsApp tersimpan di folder <code>auth/</code> (tidak pernah di-commit).</p>
+          <summary>Datanya di mana?<span class="plus">+</span></summary>
+          <p>Lokal: SQLite untuk Discord, JSON store untuk WhatsApp. Sesi WhatsApp di folder <code>auth/</code> yang tidak pernah di-commit.</p>
         </details>
         <details>
-          <summary>Bisa dipakai di komunitasku?</summary>
-          <p>Bisa. Lihat README repo ZENITH untuk setup; konfigurasi ada di <code>.env.example</code> masing-masing bot.</p>
-        </details>
-        <details>
-          <summary>Apakah aman?</summary>
-          <p>Gunakan token dengan hak minimum, jangan bagikan folder <code>auth/</code>, dan jalankan di host terpercaya. Detail di SECURITY.md.</p>
+          <summary>Aman dipakai?<span class="plus">+</span></summary>
+          <p>Gunakan token dengan hak minimum, jangan bagikan folder <code>auth/</code>, dan jalankan di host terpercaya. Detail ada di SECURITY.md.</p>
         </details>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="cta">
-      <h2>Siap menghidupkan komunitasmu?</h2>
+    <section class="cta-block">
+      <h2>SIAP MENGHIDUPKAN KOMUNITASMU?</h2>
       <p>Klon repo, isi <code>.env</code>, jalankan bot. Dua platform, satu ekosistem.</p>
-      <div class="cta-actions">
-        <a class="btn btn-primary" href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA" target="_blank" rel="noopener">Buka Repo ZENITH ↗</a>
-        <button class="btn btn-ghost" id="copyCmd" data-cmd="git clone https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA.git">Salin perintah clone ⧉</button>
+      <div class="cta-row">
+        <a class="btn btn-green" href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA" target="_blank" rel="noopener">BUKA REPO ↗</a>
+        <button class="btn btn-white" id="copyCmd" data-cmd="git clone https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA.git">SALIN PERINTAH CLONE ⧉</button>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="site-foot">
     <p>© <span id="year">2026</span> ZENITH · dibangun oleh Arfan Jordan (EruZerion) dengan bantuan Haxxor Prometheus 💜</p>
-    <p class="tiny">Landing page statis · GitHub Pages · <a href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA">source ↗</a></p>
+    <p class="tiny">Landing statis · GitHub Pages · <a href="https://github.com/EruZerion/ZENITH-BOT-SOCIAL-MEDIA">source ↗</a></p>
   </footer>
 
   <script src="assets/script.js"></script>
