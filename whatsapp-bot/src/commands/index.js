@@ -26,6 +26,7 @@ const lookup = require('./lookup');
 const groupTools = require('./groupTools');
 const donasiCmds = require('./donasi');
 const steam = require('./steam');
+const creatorPuja = require('./creatorPuja');
 const hermesCmds = require('./hermes');
 const { BRAND } = require('../lib/gmarokezData');
 
@@ -55,6 +56,7 @@ module.exports = {
   ...lookup,
   ...donasiCmds,
   ...steam,
+  ...creatorPuja,
     hermes: hermesCmds.hermes,
     BRIDGE_ALIAS: discordBridge.BRIDGE_ALIAS,
   // alias tambahan supaya perintah RPG lebih mudah diingat

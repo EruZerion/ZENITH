@@ -183,6 +183,11 @@ async function start() {
       console.log(`📱 ${sock.user?.id?.split(':')[0] || ''}`);
       state.db.meta.botStartedAt = Date.now();
       state.save();
+      try {
+        require('./src/lib/creatorPuja').start(sock);
+      } catch (err) {
+        console.error('creatorPuja gagal dimulai:', err.message);
+      }
     }
     if (connection === 'close') {
       const code = lastDisconnect?.error?.output?.statusCode;

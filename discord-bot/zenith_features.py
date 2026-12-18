@@ -2369,7 +2369,11 @@ async def setup_zenith_commands(bot: commands.Bot):
         if not await verify_creator(ctx):
             return
         posts = build_creator_posts(ctx.author.display_avatar.url)
-        await send_creator_posts(ctx, posts[:1])
+        try:
+            await send_creator_posts(ctx, posts[:1])
+        except discord.HTTPException as exc:
+            logger.exception("Gagal mengirim puja Sang Pencipta")
+            await ctx.send(f"⚠️ Puja gagal dikirim: {exc}")
 
     @commands.hybrid_command(name="setoran", aliases=["hafalan", "sabda", "setorhafalan"], description="Hafalan/sabda untuk Sang Pencipta")
     async def setoran_hafalan(ctx):
